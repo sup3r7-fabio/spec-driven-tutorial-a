@@ -51,6 +51,8 @@ description: "Task list template for feature implementation"
 - [ ] T001 Create project structure per implementation plan
 - [ ] T002 Initialize [language] project with [framework] dependencies
 - [ ] T003 [P] Configure linting and formatting tools
+ - [ ] T003 [P] Configure linting and formatting tools
+ - [ ] T003a [P] Configure CI lint/format checks to fail the build on violations
 
 ---
 
@@ -67,6 +69,8 @@ Examples of foundational tasks (adjust based on your project):
 - [ ] T006 [P] Setup API routing and middleware structure
 - [ ] T007 Create base models/entities that all stories depend on
 - [ ] T008 Configure error handling and logging infrastructure
+ - [ ] T008 Configure error handling and logging infrastructure
+ - [ ] T008a Create baseline observability dashboards and alerts for critical flows
 - [ ] T009 Setup environment configuration management
 
 **Checkpoint**: Foundation ready - user story implementation can now begin in parallel
@@ -85,6 +89,9 @@ Examples of foundational tasks (adjust based on your project):
 
 - [ ] T010 [P] [US1] Contract test for [endpoint] in tests/contract/test_[name].py
 - [ ] T011 [P] [US1] Integration test for [user journey] in tests/integration/test_[name].py
+ - [ ] T009a [P] [US1] Unit tests to demonstrate TDD (tests must fail before implementation)
+ - [ ] T009b [P] [US1] Add performance/regression test for any critical path touched by US1
+ - [ ] T009c [US1] Add accessibility tests or manual checks where UI is affected
 
 ### Implementation for User Story 1
 
@@ -153,6 +160,8 @@ Examples of foundational tasks (adjust based on your project):
 - [ ] TXXX [P] Documentation updates in docs/
 - [ ] TXXX Code cleanup and refactoring
 - [ ] TXXX Performance optimization across all stories
+ - [ ] TXXX Performance optimization across all stories
+ - [ ] TXXX Accessibility and UX polish (visual tests, a11y audits)
 - [ ] TXXX [P] Additional unit tests (if requested) in tests/unit/
 - [ ] TXXX Security hardening
 - [ ] TXXX Run quickstart.md validation

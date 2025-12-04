@@ -31,7 +31,15 @@
 
 *GATE: Must pass before Phase 0 research. Re-check after Phase 1 design.*
 
-[Gates determined based on constitution file]
+This project enforces a set of mandatory gates derived from the Constitution. The plan MUST document how it will meet each of the following gates for the feature. Automation and reviewers will validate them during PRs and CI:
+
+- Code quality: linters/formatters and modular design intent.
+- Test coverage: unit tests, integration/contract tests, and where required, end-to-end tests and coverage targets.
+- UX and accessibility: design sign-off, accessibility checks (WCAG baseline), and user acceptance criteria.
+- Performance & resource budgets: measurable performance outcomes and performance/regression tests when applicable.
+- Security & compliance checks where regulated data or secrets are involved.
+
+If the plan requires an exception to any gate (e.g., early experimental implementation), the exception MUST be explicitly documented with a remediation timeline.
 
 ## Project Structure
 

@@ -90,6 +90,12 @@
 - **FR-004**: System MUST [data requirement, e.g., "persist user preferences"]
 - **FR-005**: System MUST [behavior, e.g., "log all security events"]
 
+### Non-Functional Requirements
+
+- **NFR-001**: Performance objectives MUST be defined in the plan (e.g., p95 latency, throughput, resource budgets) and validated by tests.
+- **NFR-002**: Accessibility requirements MUST be defined for any user-facing feature and satisfy the project's accessibility baseline (e.g., WCAG 2.1 AA where applicable).
+- **NFR-003**: Observability requirements MUST be defined (key metrics, logging, and any alerting thresholds) for production monitoring.
+
 *Example of marking unclear requirements:*
 
 - **FR-006**: System MUST authenticate users via [NEEDS CLARIFICATION: auth method not specified - email/password, SSO, OAuth?]
@@ -113,3 +119,7 @@
 - **SC-002**: [Measurable metric, e.g., "System handles 1000 concurrent users without degradation"]
 - **SC-003**: [User satisfaction metric, e.g., "90% of users successfully complete primary task on first attempt"]
 - **SC-004**: [Business metric, e.g., "Reduce support tickets related to [X] by 50%"]
+
+### UX & Acceptance
+
+- Each user story MUST include explicit acceptance criteria that address UX behavior, accessibility checks, and how the journey will be validated (manual or automated acceptance tests).
